@@ -1,0 +1,35 @@
+
+Exponential Smoothing Forecast for LandAndOceanAverageTemperature
+Method: ADDWINTERS
+Number of Observations: 88
+Forecast Periods: 12
+
+Fit Statistics:
+  RMSE     = 0.1454
+  MAE      = 0.1169
+  MAPE     = 0.7542
+  MSE      = 0.0212
+  AIC      = -287.0556
+
+Smoothing Weights:
+  ALPHA      = 0.3000
+  BETA       = 0.1000
+  GAMMA      = 0.1000
+
+Forecasts:
+  Period     Predict        
+  1          16.4726        
+  2          17.1523        
+  3          17.3895        
+  4          17.3794        
+  5          16.7312        
+  6          15.8681        
+  7          14.8635        
+  8          14.2595        
+  9          13.9690        
+  10         14.3229        
+  11         14.9312        
+  12         15.7318        
+
+
+

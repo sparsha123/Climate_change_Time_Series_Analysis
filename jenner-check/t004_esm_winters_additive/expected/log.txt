@@ -1,0 +1,19 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA Work.preProcessedData
+
+NOTE: Processing inline DATALINES (120 lines)
+
+NOTE: Read 100 rows from DATALINES.
+NOTE: Wrote Work.preProcessedData (100 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS Graphics is ON (width=640px, height=480px, format=SVG).
+NOTE: PROC ESM data=Work.preProcessedData
+
+NOTE: Using Python for ESM estimation
+NOTE: Output dataset WORK.OUT created with 112 observations.
+NOTE: PROC DELETE datasets=Work.preProcessedData
+
+NOTE: Deleting WORK.PREPROCESSEDDATA (memtype=DATA).
+NOTE: 1 dataset(s) deleted.

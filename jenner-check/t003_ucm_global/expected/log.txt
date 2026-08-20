@@ -1,0 +1,23 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA Work.preProcessedData
+
+NOTE: Processing inline DATALINES (120 lines)
+
+NOTE: Read 100 rows from DATALINES.
+NOTE: Wrote Work.preProcessedData (100 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS Graphics is ON (width=640px, height=480px, format=SVG).
+NOTE: PROC UCM data=Work.preProcessedData
+
+NOTE: Using Python statsmodels version 0.14.6
+NOTE: PROC UCM: Python renderer (ucm_renderer.py) executed the model via statsmodels.
+NOTE: ODS plot written: ucm_components.spec.json
+NOTE: ODS plot written: ucm_forecast.spec.json
+NOTE: ODS plot written: ucm_diagnostics.spec.json
+NOTE: Processed 100 rows.
+NOTE: PROC DELETE datasets=Work.preProcessedData
+
+NOTE: Deleting WORK.PREPROCESSEDDATA (memtype=DATA).
+NOTE: 1 dataset(s) deleted.

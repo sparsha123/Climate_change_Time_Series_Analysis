@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_arima_seasonal_diff",
+  "source_file": "ARIMA(2,1,2)(2,1,2)s.sas",
+  "source_blob_sha": "8590e9aeda95df3e76779c800b404b5812fefaa0",
+  "source_commit": "066e9d492271f6d0a482cd103eb676d4b45a58ee",
+  "notes": "PROC ARIMA(2,1,2)(2,1,2)s with regular + seasonal differencing (identify var=...(1 12)) on global land+ocean average temperature -- a distinct technique from t001's non-differenced model. The original script read STSM.GLOBALTEMPERATURE via a SAS Studio libname; autoexec.sas rebuilds Work.preProcessedData from a 100-row (options obs=100 cap) sample of the repo's own globalfull.sas7bdat (2006-2015 monthly). All IDENTIFY/ESTIMATE/FORECAST/OUTLIER options, including the original lead=1032 forecast horizon, are unchanged from the source script."
+}
