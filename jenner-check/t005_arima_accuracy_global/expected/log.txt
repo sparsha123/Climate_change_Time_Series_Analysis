@@ -1,0 +1,46 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA Work.Globalfull
+
+NOTE: Processing inline DATALINES (99 lines)
+
+NOTE: Read 99 rows from DATALINES.
+NOTE: Wrote Work.Globalfull (99 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=Work.Globalfull
+
+NOTE: Read 99 rows from Work.Globalfull.
+NOTE: Wrote Work.preProcessedData (99 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: ODS Graphics is ON (width=640px, height=480px, format=SVG).
+NOTE: PROC ARIMA data=Work.preProcessedData
+
+NOTE: Using Python statsmodels version 0.14.6
+NOTE: Output dataset work.out created with 72 observations.
+NOTE: OUTSTAT dataset work.outstat created.
+NOTE: ODS plot written: arima_acf.spec.json
+NOTE: ODS plot written: arima_forecast.spec.json
+NOTE: ODS plot written: arima_diagnostics.spec.json
+NOTE: PROC ARIMA completed. 1 model(s) estimated.
+NOTE: PROC SQL 
+
+NOTE: Macro variable MAE =   0.0862
+NOTE: Macro variable RMSE =   0.1013
+NOTE: Macro variable MAPE =   0.5653
+NOTE: PROC SQL statement used.
+NOTE: accuracy for work.out -- MAE=  0.0862 RMSE=  0.1013 MAPE=  0.5653
+NOTE: DATA _null_
+
+NOTE: DATA _null_ completed. Output written to FILE PRINT
+NOTE: DATA work.allmodels
+
+
+NOTE: Read 72 rows from work.out.
+NOTE: Wrote work.allmodels (72 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=work.allmodels
+
+NOTE: PROC PRINT completed: 20 observations printed, 7 variables

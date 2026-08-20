@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-20T15:58:00Z",
+  "_captured_run_id": "r_1c9e94418f5644899390d597b8a744b4",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA Work.preProcessedData",
+    "NOTE: Wrote Work.preProcessedData (100 rows, 9 columns).",
+    "NOTE: PROC ESM data=Work.preProcessedData",
+    "NOTE: Output dataset WORK.OUT created with 112 observations."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

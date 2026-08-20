@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_ucm_global",
+  "source_file": "UCM.sas",
+  "source_blob_sha": "e4b6779a3c0a6cdccdca8a93181b5e3eec3c1fda",
+  "source_commit": "066e9d492271f6d0a482cd103eb676d4b45a58ee",
+  "notes": "PROC UCM (unobserved components model) with irregular component and 12-month forecast on global land+ocean average temperature. The original script read STSM.GLOBALTEMPERATURE via a SAS Studio libname; autoexec.sas rebuilds Work.preProcessedData from a 100-row (options obs=100 cap) sample of the repo's own globalfull.sas7bdat (2006-2015 monthly). MODEL/IRREGULAR/ESTIMATE/FORECAST/OUTLIER options are unchanged from the source script."
+}

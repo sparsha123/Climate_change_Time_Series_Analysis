@@ -1,0 +1,53 @@
+
+  Dependent Variable: LandAndOceanAverageTemperature
+  Label: LandAndOceanAverageTemperature
+  Time ID Variable: dt
+  Interval: month
+  Number of Observations: 100
+
+          Final Estimates of the Free Parameters
+
+                                          Approx        Approx
+Component    Parameter          Estimate  Std Error  t Value  Pr > |t|
+Irregular    Error Variance      1.55575    0.23115        .         .
+Level        Error Variance      0.00000    0.00000        .         .
+
+          Likelihood Based Fit Statistics
+
+Statistic                          Value
+Full Log Likelihood              -164.65473
+AIC (smaller is better)           333.30946
+BIC (smaller is better)           338.51980
+
+  Component Variances:
+  Component          Estimate      Std Error
+  -----------        ----------    ----------
+  sigma2.irregular       1.5557        0.2312
+  sigma2.level           0.0000        0.0000
+
+  Irregular Component:
+
+  Fit Statistics:
+    AIC: 333.3095
+    BIC: 338.5198
+    Log Likelihood: -164.6547
+
+  Forecasts:
+  Obs    Forecast      StdErr       Lower        Upper
+  ---    --------      ------       -----        -----
+  1         15.7755      1.2535     13.3187     18.2324
+  2         15.7755      1.2535     13.3187     18.2324
+  3         15.7755      1.2535     13.3187     18.2324
+  4         15.7755      1.2535     13.3187     18.2324
+  5         15.7755      1.2535     13.3187     18.2324
+  6         15.7755      1.2535     13.3187     18.2324
+  7         15.7755      1.2535     13.3187     18.2324
+  8         15.7755      1.2535     13.3187     18.2324
+  9         15.7755      1.2535     13.3187     18.2324
+  10        15.7755      1.2535     13.3187     18.2324
+  11        15.7755      1.2535     13.3187     18.2324
+  12        15.7755      1.2535     13.3187     18.2324
+
+  Outlier Detection Summary:
+    No outliers detected.
+

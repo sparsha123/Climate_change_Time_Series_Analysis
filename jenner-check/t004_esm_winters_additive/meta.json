@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_esm_winters_additive",
+  "source_file": "winteradditivemethod.sas",
+  "source_blob_sha": "6ed639de223bb8aab0c658ad749dea8d8a9ed432",
+  "source_commit": "066e9d492271f6d0a482cd103eb676d4b45a58ee",
+  "notes": "PROC ESM with model=addwinters (Winters additive exponential smoothing) on global land+ocean average temperature -- the technique the README credits with the project's best city-level RMSE (0.42). The original script read STSM.GLOBALTEMPERATURE via a SAS Studio libname; autoexec.sas rebuilds Work.preProcessedData from a 100-row (options obs=100 cap) sample of the repo's own globalfull.sas7bdat (2006-2015 monthly). BACK/LEAD/SEASONALITY/FORECAST options are unchanged from the source script."
+}
